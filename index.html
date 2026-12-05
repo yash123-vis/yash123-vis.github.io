@@ -1,70 +1,316 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f8f5">
-<meta name="description" content="Yash Bhagia — Data Science, Machine Learning and Generative AI.">
-<meta property="og:title" content="Yash Bhagia | Data Science & AI">
-<meta property="og:description" content="Data science and AI practitioner working across machine learning, data systems and generative AI.">
-<title>Yash Bhagia — Data Science & AI</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f7f8f5;--ink:#17221f;--muted:#626e68;--line:#dce2dc;--green:#176b50;--mint:#dceee5;--card:#fff;--mono:'DM Mono',monospace;--sans:Manrope,Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 52px));margin:auto}
-header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#f7f8f5ed;backdrop-filter:blur(14px);z-index:20}.brand{font:500 12px var(--mono);letter-spacing:1px}.brand span{color:var(--green)}nav{display:flex;gap:27px;align-items:center;font-size:11px;color:var(--muted)}nav a:hover,.text-link:hover{color:var(--green)}.nav-contact{border:1px solid #aebbb2;padding:8px 13px;color:var(--ink)}
-.hero{padding:92px 0 74px;display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center}.eyebrow,.kicker,.micro{font:10px var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--green)}.eyebrow:before{content:'✳';margin-right:9px}h1{font-size:clamp(48px,6vw,76px);line-height:1.08;letter-spacing:-4.3px;margin:22px 0 24px;font-weight:700}.hero h1 em{font-style:normal;color:var(--green)}.intro{font-size:16px;color:var(--muted);max-width:580px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:29px 0 25px}.btn{display:inline-flex;align-items:center;gap:10px;padding:11px 16px;border:1px solid #aebbb2;font-size:11px;font-weight:700}.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.btn:hover{transform:translateY(-2px)}.social{display:flex;gap:20px;font:10px var(--mono);letter-spacing:.4px;color:var(--muted)}.hero-art{border:1px solid var(--line);background:#eef2ed;padding:26px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between}.art-top{display:flex;justify-content:space-between;font:9px var(--mono);letter-spacing:1px;color:var(--muted)}.flow{display:grid;grid-template-columns:1fr 26px 1fr;gap:10px;align-items:center;margin:22px 0}.flow-col{display:grid;gap:10px}.flow-node{background:#fff;border:1px solid #d5ded6;padding:13px 12px;font-size:11px;font-weight:700}.flow-node small{display:block;font:9px var(--mono);color:var(--green);margin-bottom:4px}.flow-arrow{text-align:center;color:var(--green);font-size:20px}.flow-node.dark{background:#1b332a;color:#fff;border-color:#1b332a}.flow-node.dark small{color:#a9d9c0}.art-caption{font-size:11px;color:var(--muted);max-width:340px}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.metric{padding:0 24px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border:0}.metric strong{display:block;font-size:24px;letter-spacing:-1px}.metric span{font:9px var(--mono);color:var(--muted);letter-spacing:.5px;text-transform:uppercase}
-section.block{padding:86px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:35px}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-2px;line-height:1.2;margin:11px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:390px;margin:0}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:65px}.about-copy p{font-size:14px;color:var(--muted);margin:0 0 16px}.about-copy .statement{font-size:19px;color:var(--ink);line-height:1.8}.principles{display:grid;gap:0}.principle{padding:17px 0;border-top:1px solid var(--line)}.principle strong{font-size:13px;display:block}.principle span{font-size:11px;color:var(--muted)}
-.work-list{border-top:1px solid var(--line)}.work{display:grid;grid-template-columns:65px 1fr 190px;gap:25px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}.work-no{font:11px var(--mono);color:var(--green);padding-top:4px}.work h3{font-size:17px;margin:0 0 5px}.work .role{font:9px var(--mono);letter-spacing:1px;color:var(--green);text-transform:uppercase}.work p{font-size:12px;color:var(--muted);margin:9px 0 0}.work time{text-align:right;font:10px var(--mono);color:var(--muted);padding-top:4px}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project{background:var(--card);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;min-height:250px}.project-top{display:flex;justify-content:space-between;align-items:center}.project-no{font:10px var(--mono);color:var(--green)}.status{font:9px var(--mono);color:var(--muted);border:1px solid var(--line);padding:4px 7px}.project h3{font-size:18px;line-height:1.4;margin:19px 0 8px}.project p{font-size:12px;color:var(--muted);margin:0 0 18px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.tags span{font:9px var(--mono);color:#45564d;background:#eef3ef;padding:5px 8px}
-.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.skill-group{padding:22px 23px;border-right:1px solid var(--line)}.skill-group:first-child{padding-left:0}.skill-group:last-child{border:0}.skill-group h3{font-size:13px;margin:0 0 10px}.skill-group p{font-size:11px;color:var(--muted);margin:0 0 14px}.skill-group .tags span{background:transparent;border:1px solid var(--line)}
-.research-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:15px}.research-card{border:1px solid var(--line);background:#fff;padding:25px}.research-card h3{font-size:17px;line-height:1.5;margin:14px 0 8px}.research-card p{font-size:12px;color:var(--muted)}.research-card .pub-date{font:9px var(--mono);color:var(--green)}.cert-list{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);display:grid;grid-template-columns:180px 1fr;gap:30px}.cert-list h3{font:10px var(--mono);letter-spacing:1px;color:var(--green);text-transform:uppercase}.cert-list ul{margin:0;padding-left:18px;display:grid;grid-template-columns:1fr 1fr;gap:8px 25px;color:var(--muted);font-size:11px}
-.contact{background:#eaf0eb;border:1px solid #d7e0d8;padding:48px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact h2{font-size:clamp(30px,4vw,43px);letter-spacing:-2px;line-height:1.2;margin:12px 0}.contact p{font-size:12px;color:var(--muted);max-width:520px}.contact .actions{margin:0}
-footer{padding:25px 0;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font:9px var(--mono);letter-spacing:.4px}.reveal{opacity:0;transform:translateY(12px);transition:opacity .55s ease,transform .55s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding-top:70px}.hero-art{min-height:280px}.about-grid{grid-template-columns:1fr;gap:25px}.work{grid-template-columns:45px 1fr}.work time{grid-column:2;text-align:left;padding:0}.skill-groups{grid-template-columns:1fr}.skill-group,.skill-group:first-child{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}.skill-group:last-child{border:0}.research-grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.contact .actions{margin-top:5px}.section-head{align-items:start;flex-direction:column}}
-@media(max-width:560px){.wrap{width:calc(100% - 36px)}header{height:68px}nav{gap:12px}nav a:not(.nav-contact){display:none}h1{letter-spacing:-2.8px}.hero{padding:62px 0 50px}.metrics{gap:10px}.metric{padding:0 10px}.metric strong{font-size:19px}.metric span{font-size:8px}.block{padding:65px 0!important}.projects{grid-template-columns:1fr}.cert-list{grid-template-columns:1fr;gap:8px}.cert-list ul{grid-template-columns:1fr}.contact{padding:29px 23px}.flow{grid-template-columns:1fr 18px 1fr;gap:6px}.flow-node{padding:10px 8px;font-size:10px}.hero-art{padding:18px}.social{gap:13px}footer{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yash Bhagia | AI/ML Engineer &amp; Data Scientist</title>
+  <meta name="description" content="Yash Bhagia, AI/ML engineer at Accenture building generative AI, RAG and agentic AI systems, and forecasting models.">
+  <meta name="theme-color" content="#4F46E5">
+  <meta property="og:title" content="Yash Bhagia | AI/ML Engineer &amp; Data Scientist">
+  <meta property="og:description" content="Generative AI, RAG, agentic AI and time-series forecasting.">
+  <meta property="og:image" content="assets/yash-portrait.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<header class="wrap"><a class="brand" href="#top">YASH BHAGIA <span>✳</span></a><nav><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact ↗</a></nav></header>
-<main id="top">
-<section class="hero wrap">
-<div><div class="eyebrow">Data Science · Machine Learning · Generative AI</div><h1>Yash<br><em>Bhagia.</em></h1><p class="intro">I work across data science, machine learning and AI — turning complex data into useful systems, and exploring the ideas that make intelligent models work.</p><div class="actions"><a class="btn primary" href="#projects">Explore selected work <span>↗</span></a><a class="btn" href="https://github.com/yash123-vis" target="_blank" rel="noreferrer">GitHub profile ↗</a></div><div class="social"><a href="https://github.com/yash123-vis" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="#research">RESEARCH ↗</a></div></div>
-<div class="hero-art"><div class="art-top"><span>DATA → INTELLIGENCE</span><span>01 / SYSTEMS THINKING</span></div><div class="flow"><div class="flow-col"><div class="flow-node"><small>INPUT</small>Data & signals</div><div class="flow-node"><small>METHOD</small>Models & learning</div></div><div class="flow-arrow">→</div><div class="flow-col"><div class="flow-node dark"><small>OUTPUT</small>Useful predictions</div><div class="flow-node"><small>IMPACT</small>Better decisions</div></div></div><div class="art-caption">A practical interest in the full journey — from raw data and model design to evaluation, deployment and real-world use.</div></div>
-</section>
-<div class="wrap metrics"><div class="metric"><strong>2.5M+</strong><span>Examination records worked with</span></div><div class="metric"><strong>4</strong><span>Professional experiences</span></div><div class="metric"><strong>ML + GenAI</strong><span>Core technical interests</span></div></div>
-<section class="block" id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">01 — About</div><h2>Data-minded.<br>Research-curious.</h2></div><p>My work sits between practical data systems and the evolving science of machine intelligence.</p></div><div class="about-grid"><div class="about-copy"><p class="statement">I enjoy solving problems where data engineering, statistical thinking and machine learning meet.</p><p>My experience spans large-scale data analysis, enterprise data workflows and AI-focused experimentation. I like taking an ambiguous problem, structuring it, testing ideas and communicating what the results actually mean.</p><p>I'm also building a stronger research foundation in generative AI, learning theory and representation learning — with a long-term interest in postgraduate research.</p></div><div class="principles"><div class="principle"><strong>Applied problem solving</strong><span>Build solutions around real constraints and measurable needs.</span></div><div class="principle"><strong>Evidence over hype</strong><span>Care about evaluation, reproducibility and honest limitations.</span></div><div class="principle"><strong>Theory meets practice</strong><span>Connect mathematical ideas with working ML systems.</span></div></div></div></div></section>
-<section class="block" id="work"><div class="wrap"><div class="section-head"><div><div class="kicker">02 — Experience</div><h2>Work & contribution.</h2></div><p>Experience across analytics, coordination, machine learning and enterprise data engineering.</p></div><div class="work-list">
-<div class="work"><div class="work-no">01</div><div><div class="role">Associate Software Engineer</div><h3>Accenture</h3><p>Contributing to enterprise data engineering and AI-oriented initiatives, with experience across data workflows, cloud platforms and generative AI experimentation.</p></div><time>Nov 2025 — Present</time></div>
-<div class="work"><div class="work-no">02</div><div><div class="role">Young Professional · Data Analyst</div><h3>National Testing Agency</h3><p>Worked with large-scale examination datasets, supporting data processing and analytical workflows across student records.</p></div><time>Mar 2025 — Aug 2025</time></div>
-<div class="work"><div class="work-no">03</div><div><div class="role">Coordinator</div><h3>Quality Council of India</h3><p>Supported coordination and operational execution, working across stakeholders and structured processes.</p></div><time>Dec 2024 — Mar 2025</time></div>
-<div class="work"><div class="work-no">04</div><div><div class="role">Machine Learning Engineer</div><h3>TechnoHacks</h3><p>Worked on applied machine learning tasks and model-development exercises using Python-based tools.</p></div><time>Jul 2024 — Dec 2024</time></div>
-</div></div></section>
-<section class="block" id="projects"><div class="wrap"><div class="section-head"><div><div class="kicker">03 — Selected work</div><h2>Questions I'm working on.</h2></div><p>A selection of project directions and applied problem areas. Each is labelled honestly as a direction until a public implementation or write-up is available.</p></div><div class="projects">
-<article class="project"><div class="project-top"><span class="project-no">01 / GENERATIVE AI</span><span class="status">Project direction</span></div><h3>Agentic AI Research Assistant</h3><p>How can an AI assistant retrieve evidence, reason across sources and support a multi-step research workflow while keeping answers traceable?</p><div class="tags"><span>LLMs</span><span>RAG</span><span>Agentic workflows</span><span>Evaluation</span></div></article>
-<article class="project"><div class="project-top"><span class="project-no">02 / FORECASTING</span><span class="status">Project direction</span></div><h3>Demand Forecasting & Inventory Optimization</h3><p>Connecting demand prediction with replenishment decisions to study the trade-offs between service levels, inventory and uncertainty.</p><div class="tags"><span>Time series</span><span>Forecasting</span><span>Optimization</span><span>Python</span></div></article>
-<article class="project"><div class="project-top"><span class="project-no">03 / GRAPH LEARNING</span><span class="status">Project direction</span></div><h3>Graph Neural Networks for Fraud Detection</h3><p>Using transaction relationships and graph structure to explore suspicious patterns that may be missed by row-wise classification.</p><div class="tags"><span>GNNs</span><span>PyTorch</span><span>Graph learning</span></div></article>
-<article class="project"><div class="project-top"><span class="project-no">04 / HEALTHCARE AI</span><span class="status">Project direction</span></div><h3>Patient Deterioration Early Warning</h3><p>Exploring longitudinal clinical signals, risk prediction and interpretable early-warning models for patient monitoring.</p><div class="tags"><span>Clinical time series</span><span>Predictive ML</span><span>Explainability</span></div></article>
-</div></div></section>
-<section class="block" id="skills"><div class="wrap"><div class="section-head"><div><div class="kicker">04 — Skills & tools</div><h2>The tools behind the work.</h2></div><p>A practical toolkit across data, machine learning and cloud platforms.</p></div><div class="skill-groups">
-<div class="skill-group"><h3>Data & engineering</h3><p>Preparing, transforming and working with data at scale.</p><div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>Pandas</span><span>NumPy</span><span>Databricks</span></div></div>
-<div class="skill-group"><h3>Machine learning & AI</h3><p>Modelling, experimentation and intelligent applications.</p><div class="tags"><span>PyTorch</span><span>Scikit-learn</span><span>XGBoost</span><span>TensorFlow</span><span>Generative AI</span><span>GANs</span></div></div>
-<div class="skill-group"><h3>Cloud & analytics</h3><p>Platforms and tools for deployment and decision support.</p><div class="tags"><span>AWS</span><span>Azure</span><span>Power BI</span><span>Excel</span><span>ETL</span><span>Data warehousing</span></div></div>
-</div></div></section>
-<section class="block" id="research"><div class="wrap"><div class="section-head"><div><div class="kicker">05 — Research & learning</div><h2>Beyond the implementation.</h2></div><p>Interested in the foundations, evaluation and societal applications of machine learning.</p></div><div class="research-grid">
-<div class="research-card"><div class="micro">Research interests</div><h3>Generative AI<br>Learning Theory<br>Geometric Deep Learning</h3><p>Related interests: representation learning, signal processing, healthcare AI and reliable machine learning.</p></div>
-<div class="research-card"><div class="pub-date">PUBLICATION · OCT 2026</div><h3>Machine Learning for Disaster Monitoring from Social Media: A Systematic Review</h3><p>A systematic review synthesising machine learning pipelines for disaster monitoring, including text classification, named entity recognition and spatial aggregation.</p><p><span class="micro">Publication link to be added</span></p></div>
-</div><div class="cert-list"><h3>Certifications</h3><ul><li>Microsoft Certified: Azure Data Scientist Associate</li><li>Databricks Certified Machine Learning Associate</li><li>Oracle APEX Cloud Developer Certified Professional</li></ul></div></div></section>
-<section class="block" id="contact"><div class="wrap contact"><div><div class="kicker">06 — Get in touch</div><h2>Have a thoughtful problem<br>to work on?</h2><p>Open to conversations around data science, applied machine learning, generative AI, research opportunities and collaboration.</p></div><div class="actions"><a class="btn primary" href="https://github.com/yash123-vis" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></div></section>
-</main>
-<footer class="wrap"><span>© <span id="year"></span> YASH BHAGIA</span><span>BUILT WITH HTML · CSS · JAVASCRIPT</span><a class="text-link" href="#top">BACK TO TOP ↑</a></footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.block,.project,.work').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
-</script>
-</body></html>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="#top">
+        <span class="logo">YB</span>
+        <span class="brand-text"><strong>Yash Bhagia</strong><small>AI/ML Engineering · GenAI</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <a class="btn btn-dark btn-sm" href="assets/Yash_Bhagia_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="top" class="wrap">
+
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero-text">
+          <img class="avatar" src="assets/yash-portrait.webp" alt="Yash Bhagia" width="112" height="112">
+          <p class="hero-role">AI/ML Engineer &amp; Data Scientist</p>
+          <h1>Yash Bhagia</h1>
+          <p class="hero-pitch">I build generative and agentic AI systems, from RAG assistants to multi-agent workflows, and the forecasting models businesses plan around.</p>
+
+          <dl class="stats">
+            <div><dt>2+</dt><dd>Years in applied AI/ML</dd></div>
+            <div><dt>40%</dt><dd>Less manual work via agents</dd></div>
+            <div><dt>3</dt><dd>Published research papers</dd></div>
+          </dl>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="#work">View portfolio</a>
+            <a class="btn btn-secondary" href="assets/Yash_Bhagia_Resume.pdf" download>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Résumé
+            </a>
+          </div>
+        </div>
+
+        <figure class="arch">
+          <div class="card arch-card">
+            <div class="arch-head"><span>Literature assistant · architecture</span><span>LangGraph</span></div>
+            <div class="arch-flow">
+              <div class="arch-step">
+                <span class="arch-label">input</span>
+                <div class="arch-row"><div class="node node-plain"><b>Research question</b><span>asked in plain language</span></div></div>
+              </div>
+              <div class="arch-arrow" aria-hidden="true"></div>
+              <div class="arch-step">
+                <span class="arch-label">orchestration</span>
+                <div class="arch-row"><div class="node node-strong"><b>Planner agent</b><span>splits it into searches</span></div></div>
+              </div>
+              <div class="arch-arrow" aria-hidden="true"></div>
+              <div class="arch-step">
+                <span class="arch-label">retrieval and reading</span>
+                <div class="arch-row">
+                  <div class="node"><b>PubMed</b><span>E-utilities API</span></div>
+                  <div class="node"><b>Web search</b><span>live sources</span></div>
+                  <div class="node"><b>Document RAG</b><span>reads the papers</span></div>
+                </div>
+              </div>
+              <div class="arch-arrow" aria-hidden="true"></div>
+              <div class="arch-step">
+                <span class="arch-label">output</span>
+                <div class="arch-row"><div class="node node-dark"><b>Structured summary</b><span>findings synthesised by an LLM</span></div></div>
+              </div>
+            </div>
+          </div>
+          <figcaption>The shape of my literature assistant: one question, three ways to gather evidence, one structured answer.</figcaption>
+        </figure>
+      </section>
+
+      <!-- ============ 01 SELECTED WORK ============ -->
+      <section id="work" class="section">
+        <p class="eyebrow">01 — Selected work</p>
+        <h2>Systems I have built</h2>
+        <p class="lede">Generative AI and analytics work from Accenture, Next Layer Technologies and my own projects, starting with one you can try yourself.</p>
+
+        <div class="grid projects">
+          <article class="card project">
+            <div class="project-top"><span class="num">01</span><span>Agentic AI at Accenture</span></div>
+            <h3>Multi-agent process automation</h3>
+            <ul class="tags"><li>LangGraph</li><li>LangChain</li><li>LLMs</li></ul>
+            <p>Workflows where several agents collaborate to plan and carry out complex enterprise tasks that used to need people at each step.</p>
+            <div class="outcomes"><div><b>40%</b><span>less manual intervention</span></div><div><b>Multi-agent</b><span>orchestration</span></div></div>
+          </article>
+
+          <article class="card project">
+            <div class="project-top"><span class="num">02</span><span>Generative AI at Accenture</span></div>
+            <h3>Enterprise RAG assistants</h3>
+            <ul class="tags"><li>RAG</li><li>Hugging Face</li><li>LLMs</li></ul>
+            <p>LLM solutions that retrieve from enterprise knowledge first, so answers stay relevant and grounded in the company’s own documents.</p>
+            <div class="outcomes"><div><b>Grounded</b><span>in company knowledge</span></div><div><b>Evaluated</b><span>for relevance</span></div></div>
+          </article>
+
+          <article class="card project">
+            <div class="project-top"><span class="num">03</span><span>Urban mobility analytics</span></div>
+            <h3>Traffic congestion prediction</h3>
+            <ul class="tags"><li>Python</li><li>Pandas</li><li>Time series</li></ul>
+            <p>Mobility data analysis for an electric-vehicle client: congestion hotspots, travel trends, and forecasts of traffic conditions for planning.</p>
+            <div class="outcomes"><div><b>Hotspots</b><span>found in mobility data</span></div><div><b>Forecasts</b><span>of congestion</span></div></div>
+          </article>
+
+          <article class="card project">
+            <div class="project-top"><span class="num">04</span><span>Commodity analytics</span></div>
+            <h3>Metal and copper demand forecasting</h3>
+            <ul class="tags"><li>ARIMA</li><li>XGBoost</li><li>Statsmodels</li></ul>
+            <p>Demand, production and consumption data modelled for seasonal patterns and market swings, with forecasts compared on error metrics.</p>
+            <div class="outcomes"><div><b>MAE, RMSE</b><span>and MAPE scoring</span></div><div><b>Seasonal</b><span>demand patterns</span></div></div>
+          </article>
+
+          <article class="card project">
+            <div class="project-top"><span class="num">05</span><span>Operations research</span></div>
+            <h3>Supply chain and inventory optimization</h3>
+            <ul class="tags"><li>Scikit-learn</li><li>Pandas</li><li>Jupyter</li></ul>
+            <p>One workflow that forecasts demand, balances supply against it, and recommends how much stock to hold and when to reorder.</p>
+            <div class="outcomes"><div><b>EOQ</b><span>and safety stock</span></div><div><b>WMAPE</b><span>forecast scoring</span></div></div>
+            <!-- TODO: <a class="text-link" href="YOUR_GITHUB_REPO_LINK">View on GitHub</a> -->
+          </article>
+
+          <article class="card project">
+            <div class="project-top"><span class="num">06</span><span>Computer vision and mobile</span></div>
+            <h3>Multiple disease detection app</h3>
+            <ul class="tags"><li>TensorFlow</li><li>Keras</li><li>Kotlin</li></ul>
+            <p>An Android app that predicts diseases from medical images with CNNs and from symptoms with a decision tree, behind Firebase sign-in.</p>
+            <div class="outcomes"><div><b>CNN</b><span>image classifiers</span></div><div><b>Android</b><span>app with Firebase</span></div></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ 02 WHAT I WORK ON ============ -->
+      <section id="focus" class="section">
+        <p class="eyebrow">02 — What I work on</p>
+        <h2>From statistics to agentic AI</h2>
+        <p class="lede">The problems I enjoy solving most.</p>
+        <div class="grid">
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></span><h3>Generative AI and RAG</h3><p>LLM applications that answer from trusted company knowledge instead of guessing.</p></div>
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a2.5 2.5 0 0 1 2.5 2.5v5"/></svg></span><h3>Agentic AI</h3><p>Multi-agent workflows in LangGraph that plan, call tools and hand work to each other.</p></div>
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><h3>Time-series forecasting</h3><p>Demand, traffic and inventory forecasts that planners can act on, scored honestly.</p></div>
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Statistics and analysis</h3><p>EDA, hypothesis testing and feature engineering before any model is trained.</p></div>
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Computer vision</h3><p>CNN classifiers for medical images and vision models for robotics.</p></div>
+          <div class="card focus"><span class="icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg></span><h3>Teaching and community</h3><p>Hands-on ML sessions as Vice President of the AMU Machine Learning Club.</p></div>
+        </div>
+      </section>
+
+      <!-- ============ 03 SKILLS ============ -->
+      <section id="skills" class="section">
+        <p class="eyebrow">03 — Skills and tooling</p>
+        <h2>The stack I reach for</h2>
+        <p class="lede">Each group links to the projects where I used it.</p>
+        <div class="grid">
+          <div class="card skill">
+            <h3>GenAI and LLMs</h3>
+            <p class="mini">Used in</p>
+            <ul class="case-links"><li><a href="#work">Multi-agent automation</a></li><li><a href="#work">Enterprise RAG assistants</a></li><li><a href="#work">Literature analysis agents</a></li></ul>
+            <p class="mini">Tools</p>
+            <ul class="tags"><li>LangGraph</li><li>LangChain</li><li>Hugging Face</li><li>Vector databases</li><li>Ollama</li><li>n8n</li></ul>
+          </div>
+          <div class="card skill">
+            <h3>ML, statistics and forecasting</h3>
+            <p class="mini">Used in</p>
+            <ul class="case-links"><li><a href="#work">Traffic congestion prediction</a></li><li><a href="#work">Copper demand forecasting</a></li><li><a href="#work">Inventory optimization</a></li></ul>
+            <p class="mini">Tools</p>
+            <ul class="tags"><li>Scikit-learn</li><li>XGBoost</li><li>Statsmodels</li><li>Pandas</li><li>SciPy</li><li>Power BI</li></ul>
+          </div>
+          <div class="card skill">
+            <h3>Deep learning and vision</h3>
+            <p class="mini">Used in</p>
+            <ul class="case-links"><li><a href="#work">Disease detection app</a></li><li><a href="#experience">Medical image research</a></li><li><a href="#focus">Robotics vision at AMU</a></li></ul>
+            <p class="mini">Tools</p>
+            <ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>OpenCV</li><li>CNNs</li><li>Transfer learning</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 04 EXPERIENCE ============ -->
+      <section id="experience" class="section">
+        <p class="eyebrow">04 — Experience</p>
+        <h2>Where I have worked</h2>
+        <ol class="timeline">
+          <li><span class="when">Aug 2025 – present</span><div><h3>Associate Software Engineer, AI/ML</h3><p class="org">Accenture, India</p><p>Builds ML and deep learning models, enterprise RAG solutions and agentic workflows with LangGraph.</p></div></li>
+          <li><span class="when">Jul 2024 – Jul 2025</span><div><h3>Data Scientist</h3><p class="org">Next Layer Technologies, India</p><p>Traffic congestion prediction for an EV client and metal and copper demand forecasting.</p></div></li>
+          <li><span class="when">Jun 2023 – Jun 2024</span><div><h3>Machine Learning Research Assistant</h3><p class="org">Aligarh Muslim University</p><p>Disease detection from healthcare data and medical images with statistics, Random Forests and CNNs.</p></div></li>
+        </ol>
+      </section>
+
+      <!-- ============ 05 RESEARCH ============ -->
+      <section id="research" class="section">
+        <p class="eyebrow">05 — Research and credentials</p>
+        <h2>Published work</h2>
+        <p class="lede">Review papers on how machine learning handles language in the real world.</p>
+        <div class="research">
+          <div class="papers">
+            <!-- TODO: replace each href="#" with the paper's link -->
+            <article class="card paper">
+              <div class="paper-meta"><span class="badge">First author</span><span>Survey</span></div>
+              <h3>Conversational AI: A Survey</h3>
+              <p>From rule-based dialogue systems to end-to-end neural models, with a bibliometric look at research trends.</p>
+              <a class="text-link" href="#" target="_blank" rel="noopener">Read the paper</a>
+            </article>
+            <article class="card paper">
+              <div class="paper-meta"><span>Systematic review</span></div>
+              <h3>Machine Learning for Disaster Monitoring from Social Media</h3>
+              <p>Text classification, NER and spatial aggregation pipelines, from classical ML to BERT and LLMs.</p>
+              <a class="text-link" href="#" target="_blank" rel="noopener">Read the paper</a>
+            </article>
+            <article class="card paper">
+              <div class="paper-meta"><span>Review</span></div>
+              <h3>Detecting Deception: ML Approaches to Fake News Detection</h3>
+              <p>Naive Bayes to RoBERTa compared across four benchmark datasets, focusing on bias and generalisation.</p>
+              <a class="text-link" href="#" target="_blank" rel="noopener">Read the paper</a>
+            </article>
+          </div>
+          <div class="certs">
+            <h3>Certifications</h3>
+            <ul>
+              <li><span>Databricks</span>Machine Learning Associate</li>
+              <li><span>Databricks</span>Generative AI Associate</li>
+              <li><span>Microsoft</span>MLOps Engineer Associate</li>
+              <li><span>Snowflake</span>SnowPro Core</li>
+              <li><span>TuteDude</span>Complete Data Science</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 06 ABOUT ============ -->
+      <section id="about" class="section">
+        <p class="eyebrow">06 — About me</p>
+        <h2>A little more about me</h2>
+        <div class="about">
+          <div class="about-photo">
+            <img src="assets/yash-portrait.webp" alt="Portrait of Yash Bhagia" width="300" height="375" loading="lazy">
+            <div class="socials">
+              <!-- TODO: put your real LinkedIn and GitHub links here -->
+              <a href="https://github.com/yash123-vis" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+              <a href="mailto:yashbhagia9@gmail.com" aria-label="Email"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="about-lead">I’m an AI/ML engineer at Accenture, building generative and agentic AI that takes real work off people’s plates.</p>
+            <p>My path started in research at Aligarh Muslim University, where I studied computer engineering and worked on disease detection. A year of client forecasting work at Next Layer Technologies taught me to care about evaluation as much as modelling.</p>
+            <p>I also enjoy teaching: as Vice President of the AMU Machine Learning Club I ran hands-on sessions and workshops for fellow students.</p>
+            <!-- TODO: add a sentence about your hobbies or interests outside work -->
+            <div class="actions">
+              <a class="btn btn-primary" href="assets/Yash_Bhagia_Resume.pdf" download>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Download résumé
+              </a>
+              <a class="btn btn-secondary" href="mailto:yashbhagia9@gmail.com">Email me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="#top"><span class="logo">YB</span><strong>Yash Bhagia</strong></a>
+        <p>AI/ML Engineer and Data Scientist. Open to conversations about generative AI, agentic systems and applied ML.</p>
+        <a class="footer-email" href="mailto:yashbhagia9@gmail.com">yashbhagia9@gmail.com</a>
+      </div>
+      <div>
+        <p class="mini">Pages</p>
+        <ul class="footer-links"><li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#research">Research</a></li><li><a href="#about">About</a></li></ul>
+      </div>
+      <div>
+        <p class="mini">Elsewhere</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/yash123-vis" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="assets/Yash_Bhagia_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Yash Bhagia</span>
+      <span>Built with HTML, CSS and JavaScript, hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
