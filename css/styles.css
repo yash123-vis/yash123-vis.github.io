@@ -330,7 +330,7 @@ body {
 .art-frame {
   overflow: hidden; border: 1.5px solid #1d2739; border-radius: 15px;
   background: #fffaf0; box-shadow: 7px 8px 0 #182238;
-  transform: rotate(.5deg);
+  transform: rotate(1.5deg);
 }
 .art-frame-head, .art-frame figcaption { display:flex; align-items:center; gap:10px; padding: 13px 16px; }
 .art-frame-head { border-bottom: 1px solid #e5ddcc; font-size: 13px; color: #252b37; }
@@ -344,8 +344,6 @@ body {
   display:block; position:relative; z-index:1; width:100%; height:auto;
   max-height: 680px; object-fit:contain; object-position:center;
   border:0; border-radius:0; box-shadow:none;
-  transform: rotate(-2deg) scale(.98);
-  transform-origin:center center;
 }
 .art-photo-wrap .orbit,
 .art-photo-wrap .art-sticker { display:none; }
