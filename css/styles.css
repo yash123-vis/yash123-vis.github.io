@@ -344,6 +344,8 @@ body {
   display:block; position:relative; z-index:1; width:100%; height:auto;
   max-height: 680px; object-fit:contain; object-position:center;
   border:0; border-radius:0; box-shadow:none;
+  transform: rotate(-2deg) scale(.98);
+  transform-origin:center center;
 }
 .art-photo-wrap .orbit,
 .art-photo-wrap .art-sticker { display:none; }
