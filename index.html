@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -22,7 +22,7 @@
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main">
       <a class="brand" href="#top">
-        <span class="logo">YB</span>
+        <span class="logo" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4c-8 0-15 6-15 14 0 5 3 9 7 11v8h16v-8c4-2 7-6 7-11C39 10 32 4 24 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 19c3-4 6-4 9 0s6 4 8 0M18 27h12M20 32h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="15" r="2" fill="#e5ae35"/><circle cx="29" cy="14" r="2" fill="#d65b45"/><path d="M24 19v8" stroke="#e5ae35" stroke-width="2"/></svg></span>
         <span class="brand-text"><strong>Yash Bhagia</strong><small>AI/ML Engineering · GenAI</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -49,56 +49,40 @@
       <!-- ============ HERO ============ -->
       <section class="hero">
         <div class="hero-text">
-          <img class="avatar" src="assets/yash-portrait.webp" alt="Yash Bhagia" width="112" height="112">
-          <p class="hero-role">AI/ML Engineer &amp; Data Scientist</p>
+          <p class="eyebrow">// AI/ML ENGINEER &amp; DATA SCIENTIST</p>
           <h1>Yash Bhagia</h1>
-          <p class="hero-pitch">I build generative and agentic AI systems, from RAG assistants to multi-agent workflows, and the forecasting models businesses plan around.</p>
-
-          <dl class="stats">
-            <div><dt>2+</dt><dd>Years in applied AI/ML</dd></div>
-            <div><dt>40%</dt><dd>Reported reduction in manual intervention, contributed to</dd></div>
-            <div><dt>3</dt><dd>Published research papers</dd></div>
-          </dl>
-
+          <p class="hero-pitch">I build intelligent systems at the intersection of <strong>machine learning, generative AI and data science</strong> — turning research ideas and complex data into useful real-world tools.</p>
+          <p class="hero-support">My work spans agentic AI, retrieval-augmented generation, statistical learning, forecasting and applied research.</p>
+          <ul class="hero-highlights">
+            <li><span class="check">✓</span> Building practical GenAI and multi-agent workflows</li>
+            <li><span class="check">✓</span> Applying ML and statistical methods to real datasets</li>
+            <li><span class="check">✓</span> Exploring learning theory and research-led AI</li>
+          </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="#work">View portfolio</a>
-            <a class="btn btn-secondary" href="assets/Yash_Bhagia_Resume.pdf" download>
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-              Résumé
-            </a>
+            <a class="btn btn-primary" href="#research">Explore my research <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="mailto:yashbhagia9@gmail.com">Get in touch</a>
+          </div>
+          <div class="hero-socials" aria-label="Quick links">
+            <a href="https://github.com/yash123-vis" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+            <a href="#research" aria-label="Research">R</a>
+            <a href="assets/Yash_Bhagia_Resume.pdf" target="_blank" rel="noopener" aria-label="Résumé">CV</a>
           </div>
         </div>
-
-        <figure class="arch">
-          <div class="card arch-card">
-            <div class="arch-head"><span>Literature assistant · architecture</span><span>LangGraph</span></div>
-            <div class="arch-flow">
-              <div class="arch-step">
-                <span class="arch-label">input</span>
-                <div class="arch-row"><div class="node node-plain"><b>Research question</b><span>asked in plain language</span></div></div>
-              </div>
-              <div class="arch-arrow" aria-hidden="true"></div>
-              <div class="arch-step">
-                <span class="arch-label">orchestration</span>
-                <div class="arch-row"><div class="node node-strong"><b>Planner agent</b><span>splits it into searches</span></div></div>
-              </div>
-              <div class="arch-arrow" aria-hidden="true"></div>
-              <div class="arch-step">
-                <span class="arch-label">retrieval and reading</span>
-                <div class="arch-row">
-                  <div class="node"><b>PubMed</b><span>E-utilities API</span></div>
-                  <div class="node"><b>Web search</b><span>live sources</span></div>
-                  <div class="node"><b>Document RAG</b><span>reads the papers</span></div>
-                </div>
-              </div>
-              <div class="arch-arrow" aria-hidden="true"></div>
-              <div class="arch-step">
-                <span class="arch-label">output</span>
-                <div class="arch-row"><div class="node node-dark"><b>Structured summary</b><span>findings synthesised by an LLM</span></div></div>
-              </div>
+        <figure class="hero-art">
+          <div class="art-frame">
+            <div class="art-frame-head"><span class="art-dot"></span><strong>Yash Bhagia</strong><span>AI / ML · RESEARCH</span></div>
+            <div class="art-photo-wrap">
+              <img class="hero-portrait" src="assets/yash-portrait.webp" alt="Portrait of Yash Bhagia" width="480" height="560">
+              <span class="orbit orbit-one" aria-hidden="true"></span>
+              <span class="orbit orbit-two" aria-hidden="true"></span>
+              <span class="art-sticker sticker-brain">✳ <small>Generative AI</small></span>
+              <span class="art-sticker sticker-network">⌘ <small>Machine Learning</small></span>
+              <span class="art-sticker sticker-chart">↗ <small>Forecasting</small></span>
+              <span class="art-sticker sticker-book">▤ <small>Research</small></span>
             </div>
+            <figcaption><span>LEARNING · BUILDING · DISCOVERING</span><span>INDIA</span></figcaption>
           </div>
-          <figcaption>The shape of my literature assistant: one question, three ways to gather evidence, one structured answer.</figcaption>
+          <p class="art-caption">A research-minded approach to building AI that works beyond the demo.</p>
         </figure>
       </section>
 
@@ -320,7 +304,7 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-about">
-        <a class="brand" href="#top"><span class="logo">YB</span><strong>Yash Bhagia</strong></a>
+        <a class="brand" href="#top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4c-8 0-15 6-15 14 0 5 3 9 7 11v8h16v-8c4-2 7-6 7-11C39 10 32 4 24 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 19c3-4 6-4 9 0s6 4 8 0M18 27h12M20 32h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="15" r="2" fill="#e5ae35"/><circle cx="29" cy="14" r="2" fill="#d65b45"/><path d="M24 19v8" stroke="#e5ae35" stroke-width="2"/></svg></span><strong>Yash Bhagia</strong></a>
         <p>AI/ML Engineer and Data Scientist. Open to conversations about generative AI, agentic systems and applied ML.</p>
         <a class="footer-email" href="mailto:yashbhagia9@gmail.com">yashbhagia9@gmail.com</a>
       </div>
