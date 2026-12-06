@@ -22,9 +22,55 @@ if (toggle && menu) {
   );
 }
 
-// 2. Highlight the nav link for the section on screen
+// 2. Light / dark theme
+// The theme is applied by the inline script in <head> before first paint;
+// this only wires up the toggle and keeps the button label honest.
+const root = document.documentElement;
+const themeToggle = document.getElementById("theme-toggle");
+const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+function readStoredTheme() {
+  try {
+    return localStorage.getItem("theme");
+  } catch (e) {
+    return null;
+  }
+}
+
+function currentTheme() {
+  return root.getAttribute("data-theme") || (darkQuery.matches ? "dark" : "light");
+}
+
+function labelFor(theme) {
+  return theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+}
+
+if (themeToggle) {
+  themeToggle.setAttribute("aria-label", labelFor(currentTheme()));
+
+  themeToggle.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    themeToggle.setAttribute("aria-label", labelFor(next));
+    try {
+      localStorage.setItem("theme", next);
+    } catch (e) {
+      /* private mode: the choice just will not persist */
+    }
+  });
+}
+
+// Follow the OS setting for visitors who have not picked a theme themselves.
+darkQuery.addEventListener("change", (event) => {
+  if (readStoredTheme()) return;
+  const theme = event.matches ? "dark" : "light";
+  root.setAttribute("data-theme", theme);
+  if (themeToggle) themeToggle.setAttribute("aria-label", labelFor(theme));
+});
+
+// 3. Highlight the nav link for the section on screen
 const navLinks = document.querySelectorAll(".nav-links a");
-const sections = ["work", "skills", "research", "about"]
+const sections = ["work", "education", "skills", "experience", "volunteering", "research", "about"]
   .map((id) => document.getElementById(id))
   .filter(Boolean);
 
@@ -43,6 +89,6 @@ if ("IntersectionObserver" in window && sections.length) {
   sections.forEach((s) => observer.observe(s));
 }
 
-// 3. Keep the footer year current
+// 4. Keep the footer year current
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
