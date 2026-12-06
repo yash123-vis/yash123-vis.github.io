@@ -435,7 +435,7 @@ svg {
 .outcomes b { font-size: 15px; }
 .outcomes span { font-size: 13px; color: var(--faint); overflow-wrap: anywhere; }
 
-.repo-link {
+.repo-link, .doc-link {
   display: inline-flex; align-items: center; gap: 7px;
   align-self: flex-start; padding: 7px 12px;
   border: 1px solid var(--line); border-radius: var(--radius-sm);
@@ -443,8 +443,11 @@ svg {
   font-size: 14px; font-weight: 600; text-decoration: none;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
-.repo-link svg { width: 16px; height: 16px; }
-.repo-link:hover { background: var(--gold-hover); border-color: var(--gold-line-strong); color: var(--accent-dark); }
+.repo-link svg, .doc-link svg { width: 16px; height: 16px; }
+.repo-link:hover, .doc-link:hover {
+  background: var(--gold-hover); border-color: var(--gold-line-strong); color: var(--accent-dark);
+}
+.paper .doc-link, .timeline .doc-link { margin-top: 14px; }
 
 /* ---------- Focus cards ---------- */
 .focus { padding: 26px; min-width: 0; }
@@ -496,8 +499,20 @@ svg {
 .research-aside { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
 .certs h3, .repo-list h3 { font-size: 20px; margin-bottom: 10px; }
 .certs ul { border-top: 1px solid var(--line); }
-.certs li { display: flex; flex-direction: column; padding: 13px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
-.certs li span { color: var(--faint); font-size: 14px; font-weight: 400; }
+.certs li { border-bottom: 1px solid var(--line); }
+.certs .cert {
+  position: relative; display: flex; flex-direction: column;
+  padding: 13px 22px 13px 0; color: var(--ink);
+  font-weight: 600; text-decoration: none; transition: color 0.2s ease;
+}
+.certs .cert > span { color: var(--faint); font-size: 14px; font-weight: 400; }
+/* Only the linked certificates get the chevron. */
+a.cert::after {
+  content: ""; position: absolute; right: 5px; top: 50%; width: 7px; height: 7px;
+  border-top: 2px solid var(--accent); border-right: 2px solid var(--accent);
+  transform: translateY(-50%) rotate(45deg);
+}
+a.cert:hover { color: var(--accent-text); }
 
 .repo-list ul { border-top: 1px solid var(--line); }
 .repo-list li { border-bottom: 1px solid var(--line); }
